@@ -109,6 +109,34 @@
       color: var(--ink);
     }
 
+/* MOBILE VERSION */
+@media screen and (max-width: 600px) {
+  body {
+    min-height: 100vh;
+    padding: 14px 12px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background-position: center top;
+    background-attachment: scroll;
+    background-size: cover;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 360px;
+    padding: 28px 20px;
+    border-radius: 18px;
+  }
+
+  h1 {
+    font-size: 27px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+}
+
   </style>
 </head>
 
